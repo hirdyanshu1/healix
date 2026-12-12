@@ -1,12 +1,12 @@
-# 🚜 JCB Road Drive
+# JCB Road Drive
 
-Hey there! 👋 Welcome to **JCB Road Drive**, a small 2D driving game I made with Python and Pygame.
+Hey there! Welcome to **JCB Road Drive**, a small 2D driving game I made with Python and Pygame.
 
-The idea is simple: you're driving a JCB (yes, a JCB, not a car 😄) down a curvy road. Dodge the obstacles, grab as many coins as you can, and try to beat your own high score. I also added a few funny politician characters along the way, because honestly a game is always more fun when it doesn't take itself too seriously.
+The idea is simple: you're driving a JCB (yes, a JCB, not a car ) down a curvy road. Dodge the obstacles, grab as many coins as you can, and try to beat your own high score. I also added a few funny politician characters along the way, because honestly a game is always more fun when it doesn't take itself too seriously.
 
 ---
 
-## 🎮 What's in the game
+## What's in the game
 
 - Drive your JCB around the screen
 - Ride on a curved road (this was harder to build than it looks!)
@@ -18,7 +18,7 @@ The idea is simple: you're driving a JCB (yes, a JCB, not a car 😄) down a cur
 
 ---
 
-## 🛠️ How I made it
+##  How I made it
 
 I built this using **Python** and **Pygame**. I wrote the JCB movement, the road, the obstacles, the coins, the scoring and the sound effects step by step, adding one thing at a time and testing it before moving on.
 
@@ -34,7 +34,7 @@ It wasn't all smooth, of course. I got stuck on bugs with movement, collisions a
 
 ---
 
-## 🚀 How to run it
+##  How to run it
 
 1. **Clone the repository**
 
@@ -52,13 +52,13 @@ It wasn't all smooth, of course. I got stuck on bugs with movement, collisions a
 
    python main.py
 
-And that's it! Start the game and enjoy driving your JCB 🚜💨
+And that's it! Start the game and enjoy driving your JCB 
 
 > You'll need Python installed on your computer. If `pip` doesn't work, try `pip3` instead.
 
 ---
 
-## ⌨️ Controls
+## Controls
 
 | Key | What it does |
 |-----|--------------|
@@ -68,22 +68,22 @@ And that's it! Start the game and enjoy driving your JCB 🚜💨
 
 ---
 
-## 🤖 A small note about AI
+## A small note about AI
 
 I did use AI as a helper while working on this project. It helped me understand a few Pygame concepts, fix some errors, and think of ideas for new features. But the actual game, including building it, testing it and making the changes, is my own work.
 
 ---
 
-## 💭 Why I made this
+##  Why I made this
 
 I wanted to build something fun and different instead of the usual project everyone makes. Making a game also pushed me to think like a user, not just like a coder: is it fun? Is it too easy? Does it feel good to play? That was a new experience for me.
 
 ---
 
-## 🙌 Thanks for checking it out!
+##  Thanks for checking it out!
 
 If you try the game, I'd love to hear what you think. If you find a bug (there's probably one hiding somewhere 🐛) or have an idea to make it better, feel free to open an issue or tell me.
 
-Happy driving! 🚜
+Happy driving! 
 
 **Made by Hirdyanshu**
