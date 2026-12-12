@@ -68,11 +68,6 @@ And that's it! Start the game and enjoy driving your JCB
 
 ---
 
-## A small note about AI
-
-I did use AI as a helper while working on this project. It helped me understand a few Pygame concepts, fix some errors, and think of ideas for new features. But the actual game, including building it, testing it and making the changes, is my own work.
-
----
 
 ##  Why I made this
 
