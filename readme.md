@@ -1,84 +1,61 @@
-# JCB Road Drive
+JCB Road Drive
 
-Hey there! Welcome to **JCB Road Drive**, a small 2D driving game I made with Python and Pygame.
-
-The idea is simple: you're driving a JCB (yes, a JCB, not a car ) down a curvy road. Dodge the obstacles, grab as many coins as you can, and try to beat your own high score. I also added a few funny politician characters along the way, because honestly a game is always more fun when it doesn't take itself too seriously.
-
----
-
-## What's in the game
-
-- Drive your JCB around the screen
-- Ride on a curved road (this was harder to build than it looks!)
-- Dodge obstacles that keep coming at you
-- Collect coins and watch your score go up
-- Keep an eye on your speed and distance travelled
-- Sound effects that make it feel alive
-- Crashed? No problem, just restart and go again
-
----
-
-##  How I made it
-
-I built this using **Python** and **Pygame**. I wrote the JCB movement, the road, the obstacles, the coins, the scoring and the sound effects step by step, adding one thing at a time and testing it before moving on.
-
-While building it, I learned a lot of things I had only read about before:
-
-- how a **game loop** actually works
-- handling **keyboard controls**
-- **collision detection**
-- **random spawning** of obstacles and coins
-- moving objects smoothly on the screen
-
-It wasn't all smooth, of course. I got stuck on bugs with movement, collisions and sounds quite a few times. Sometimes the JCB went through obstacles like a ghost, and sometimes the sound just wouldn't play. It was frustrating in the moment, but fixing each bug taught me more than any tutorial did. 😅
-
----
-
-##  How to run it
-
-1. **Clone the repository**
-
-   git clone https://github.com/hirdyanshu1/healix
-
-2. **Go into the project folder**
-
-   cd healix
-
-3. **Install Pygame**
-
-   pip install pygame
-
-4. **Run the game**
-
-   python main.py
-
-And that's it! Start the game and enjoy driving your JCB 
-
-> You'll need Python installed on your computer. If `pip` doesn't work, try `pip3` instead.
-
----
-
-## Controls
-
-| Key | What it does |
-|-----|--------------|
-| Movement keys | Move the JCB |
-| `M` | Mute / unmute the sound |
-| `R` | Restart after game over |
-
----
+This is a small game I made with Python and Pygame. You drive a JCB down a winding road, dodge the obstacles that come at you and pick up coins on the way. The whole game is in one file, main.py.
 
 
-##  Why I made this
+How to run it
 
-I wanted to build something fun and different instead of the usual project everyone makes. Making a game also pushed me to think like a user, not just like a coder: is it fun? Is it too easy? Does it feel good to play? That was a new experience for me.
+Install Pygame first, then run the file:
 
----
+    pip install pygame
+    git clone https://github.com/hirdyanshu1/healix
+    python main.py
 
-##  Thanks for checking it out!
+    or
 
-If you try the game, I'd love to hear what you think. If you find a bug (there's probably one hiding somewhere 🐛) or have an idea to make it better, feel free to open an issue or tell me.
+    Download zip file directly form releases
 
-Happy driving! 
+
+Controls
+
+1. Up arrow or W to speed up
+2. Down arrow or S to brake, and to reverse once you've stopped
+3. Left and right arrows, or A and D, to steer
+4. M to mute or unmute the sound
+5. R to restart after you crash
+
+
+How it works
+
+The road curves and keeps scrolling as you drive. Obstacles and coins appear in the lanes once you're moving fast enough. You get points for the distance you cover, for every obstacle you pass, and 50 for each coin. The game ends if you hit an obstacle or touch the edge of the road. Then you can press R to try again.
+
+
+Changing things
+
+The settings are variables at the top of main.py. You can change the top speed, how quickly you accelerate, how the steering feels, the road width, and how often obstacles and coins show up.
+
+What I want to add
+
+1. Saving the high score
+2. More types of obstacles
+3. Better graphics and music
+
+
+What's in the game
+
+1. Drive your JCB around the screen
+2. Ride on a curved road (this was harder to build than it looks!)
+3. Dodge obstacles that keep coming at you
+4. Collect coins and watch your score go up
+5. Keep an eye on your speed and distance travelled
+6. Sound effects that make it feel alive
+
+
+How I made it
+
+I built this using Python and Pygame. I wrote the JCB movement, the road, the obstacles, the coins, the scoring and the sound effects step by step, adding one thing at a time and testing it before moving on.
+
+
+thanks for checking out...
 
 **Made by Hirdyanshu**
