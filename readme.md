@@ -57,5 +57,3 @@ I built this using Python and Pygame. I wrote the JCB movement, the road, the ob
 
 
 thanks for checking out...
-
-**Made by Hirdyanshu**
